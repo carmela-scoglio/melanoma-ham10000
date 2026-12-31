@@ -1,0 +1,10 @@
+# data and model weights: not tracked
+data/
+*.zip
+*.jpg
+HAM10000_metadata.csv
+*.pt
+*.h5
+.ipynb_checkpoints/
+__pycache__/
+.venv/
